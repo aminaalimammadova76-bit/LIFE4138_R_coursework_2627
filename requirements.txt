@@ -1,0 +1,7 @@
+# Main meta-package required for the script
+tidyverse
+
+# Core packages used in the script(included within tidyverse, listed explicittly for clarity)
+dplyr
+ggplot2
+readr
